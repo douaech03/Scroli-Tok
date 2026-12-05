@@ -4,12 +4,6 @@
 
 Application intelligente de recommandation personnalisée de vidéos courtes inspirée de TikTok.
 
-## Contexte académique
-
-- Établissement : ENSA de Fès
-- Filière : ISDIA – 5ème année
-- Module : Systèmes de recommandation
-- Encadrante : Pr. Hanae Moussaoui
 
 ## Objectifs
 
