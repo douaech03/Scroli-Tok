@@ -1,6 +1,6 @@
 # ScroliTok
 
-**Scrolli 3la goustek**
+
 
 Application intelligente de recommandation personnalisée de vidéos courtes inspirée de TikTok.
 
